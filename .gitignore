@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+dist/
+dist_*/
+out/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# EasyBuilder Pro user project files & temporary outputs (keep templates/*.bin!)
+*.emtp
+*.cmtp
+*.exob
+*.ebpro
+probe_out/
+*.png
+*.jpg
+out_*.bin
+templates/diag_*.bin
